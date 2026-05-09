@@ -1,0 +1,22 @@
+header{
+	background: #406AAF;
+	color: #FFFF;
+	padding: 10px;
+
+}
+
+nav a{
+	text-align: center;
+	background: #3B7597;
+	color: #5DF8D8;
+	padding: 10px;
+}
+a{
+	background: #093C5D;
+	color: #5DF8D8;
+	padding: 10px;
+}
+img{
+	margin-top: 10px;
+	display: inline-block;
+}
